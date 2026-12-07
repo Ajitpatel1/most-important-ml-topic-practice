@@ -68,3 +68,48 @@ This is an initial step towards data collection, data analysis, and building rea
 ---
 
 **Part of my continuous Python, Data Analytics & Machine Learning learning journey.**
+
+
+
+---
+
+# Day 02 – Advanced NumPy Practical
+
+## 📌 Overview
+
+This notebook focuses on practicing important Advanced NumPy concepts used in Machine Learning and Data Analytics.
+
+## 🛠️ Topics Covered
+
+1. Advanced NumPy Operations
+2. Array Manipulation and Indexing
+3. NumPy Broadcasting
+4. Mathematical Operations
+5. Aggregation Functions
+6. Statistical Functions
+7. Practical NumPy Exercises
+
+## 🎯 Learning Objectives
+
+- Understand advanced NumPy array operations.
+- Perform efficient numerical computations.
+- Work with multidimensional arrays.
+- Apply broadcasting in practical problems.
+- Use NumPy for numerical data preprocessing.
+- Strengthen NumPy fundamentals for Machine Learning.
+
+## 💻 Technologies Used
+
+- Python
+- NumPy
+- Jupyter Notebook
+
+## 📁 Notebook
+
+`Advance_numpy.ipynb`
+
+## 🚀 Learning Outcome
+
+Developed practical understanding of NumPy operations and numerical computations that are essential for Machine Learning data preprocessing and Data Analytics.
+
+**Part of my continuous Python, Data Analytics & Machine Learning practical learning journey.**
