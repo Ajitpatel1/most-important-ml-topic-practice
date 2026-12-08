@@ -113,3 +113,102 @@ This notebook focuses on practicing important Advanced NumPy concepts used in Ma
 Developed practical understanding of NumPy operations and numerical computations that are essential for Machine Learning data preprocessing and Data Analytics.
 
 **Part of my continuous Python, Data Analytics & Machine Learning practical learning journey.**
+
+
+
+
+# Day 03 – Advanced Matplotlib | Data Analytics and Machine Learning Series
+
+## 📌 Project Overview
+
+This notebook is part of my **Data Analytics Learning Series**.
+
+On Day 03, I explored Advanced Matplotlib concepts and practiced creating customized, informative, and professional data visualizations using Python.
+
+The main objective was to understand how to represent data visually, customize charts, and improve the readability of analytical insights.
+
+## 🎯 Learning Objectives
+
+- Understanding advanced Matplotlib visualization techniques.
+- Creating multiple types of charts.
+- Customizing chart titles, labels, legends, and colors.
+- Working with multiple plots and subplots.
+- Adjusting figure size and layout.
+- Improving chart readability and presentation.
+- Visualizing data to identify patterns and trends.
+
+## 📊 Topics Covered
+
+1. Advanced Line Plot
+2. Bar Chart Customization
+3. Scatter Plot
+4. Histogram
+5. Pie Chart
+6. Subplots and Multiple Visualizations
+7. Figure Size and Layout Customization
+8. Titles, Labels, Legends and Grid
+9. Axis Customization
+10. Advanced Plot Styling
+
+*Edit this list according to the actual topics covered in your notebook.*
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+## 📁 Repository Structure
+
+```text
+Day-03-Advanced-Matplotlib/
+│
+├── Day_03_Advanced_Matplotlib.ipynb
+├── README.md
+└── dataset/ (if applicable)
+```
+
+## 💡 Key Learnings
+
+- Learned how to create and customize advanced visualizations.
+- Understood how different charts represent different types of data.
+- Practiced creating multiple visualizations using subplots.
+- Improved my ability to communicate data insights visually.
+- Understood the importance of effective data visualization in Data Analytics.
+
+## 🚀 Practical Application
+
+Advanced Matplotlib is useful in Data Analytics for:
+
+- Identifying trends and patterns.
+- Comparing business performance.
+- Understanding data distributions.
+- Detecting outliers.
+- Presenting analytical findings through visual reports.
+
+## 📈 Learning Journey
+
+This is **Day 03** of my Data Analytics Learning Series.
+
+| Day | Topic |
+|---|---|
+| Day 01 | Web Scraping with Python |
+| Day 02 | Exploratory Data Analysis (EDA) |
+| Day 03 | Advanced Matplotlib |
+
+More practical projects and data analytics concepts coming soon!
+
+## 👨‍💻 Author
+
+**Ajit Patel**
+
+Aspiring Data Analyst | Python | SQL | Excel | Power BI | Data Visualization
+
+GitHub: https://github.com/Ajitpatel1
+
+---
+
+⭐ If you find this repository useful, feel free to explore and share your feedback.
+
