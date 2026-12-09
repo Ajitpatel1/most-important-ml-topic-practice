@@ -212,3 +212,51 @@ GitHub: https://github.com/Ajitpatel1
 
 ⭐ If you find this repository useful, feel free to explore and share your feedback.
 
+
+
+
+## Day 04 – Linear Regression with Iris Dataset
+
+### Project Overview
+On Day 04, I implemented my first basic Machine Learning model using the Iris dataset from Scikit-learn.
+
+The main objective was to understand the basic workflow of a Machine Learning model, including data preparation, feature scaling, train-test splitting, model training, and prediction.
+
+### Topics Covered
+- Loading the Iris dataset using Scikit-learn
+- Converting the dataset into a Pandas DataFrame
+- Separating independent and dependent variables (X and y)
+- Checking dataset shape and missing values
+- Splitting data into training and testing sets
+- Feature scaling using StandardScaler
+- Building a Linear Regression model
+- Training the model using model.fit()
+- Making predictions using model.predict()
+
+### Technologies & Libraries
+- Python
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+
+### Dataset
+Iris Dataset (Scikit-learn built-in dataset)
+
+- Total Samples: 150
+- Features: 4
+- Target: Iris flower class
+
+### Machine Learning Workflow
+1. Load Dataset
+2. Data Preparation
+3. Train-Test Split (80% Training, 20% Testing)
+4. Feature Scaling using StandardScaler
+5. Model Creation (Linear Regression)
+6. Model Training
+7. Prediction on Test Data
+
+### Key Learning
+Understood the basic implementation workflow of a Machine Learning model and learned how to prepare, scale, split, train, and predict using Scikit-learn.
+
+**Day 04 Completed – Learning by Building!** 🚀
+
