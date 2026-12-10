@@ -260,3 +260,45 @@ Understood the basic implementation workflow of a Machine Learning model and lea
 
 **Day 04 Completed – Learning by Building!** 🚀
 
+
+
+# Day 5 – Understanding Train & Titanic Datasets
+
+## 📌 Project Overview
+This notebook focuses on understanding two datasets commonly used in Machine Learning practice: Train Dataset and Titanic Dataset.
+
+The objective is to explore the dataset structure, understand features, identify target variables, and develop basic knowledge of how real-world datasets are organized before applying Machine Learning algorithms.
+
+## 📊 Datasets Covered
+
+### 1. Train Dataset
+- Understanding dataset structure.
+- Exploring rows and columns.
+- Identifying numerical and categorical features.
+- Understanding feature relationships.
+
+### 2. Titanic Dataset
+- Understanding passenger information.
+- Exploring features such as Age, Sex, Pclass, Fare, and Embarked.
+- Identifying the target variable (Survived).
+- Understanding the basic structure of a classification problem.
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+## 🎯 Learning Objectives
+- Understand real-world datasets.
+- Learn how to inspect datasets.
+- Identify independent and dependent variables.
+- Understand numerical and categorical data.
+- Develop a foundation for Exploratory Data Analysis (EDA).
+- Understand how datasets are used in Machine Learning workflows.
+
+## 🚀 Outcome
+Built a basic understanding of two commonly used datasets and learned how to explore their structure and features before moving towards data preprocessing and Machine Learning model development.
+
+**Learning Series:** Machine Learning – Day 5
+
