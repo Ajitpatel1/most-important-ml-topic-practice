@@ -302,3 +302,62 @@ Built a basic understanding of two commonly used datasets and learned how to exp
 
 **Learning Series:** Machine Learning – Day 5
 
+
+
+
+# Day 06 – Social Network Ads Dataset: EDA & Regression Analysis
+
+## Overview
+On Day 6 of my Machine Learning learning journey, I worked with the Social Network Ads dataset to understand data patterns, explore feature relationships, and gain practical experience with data analysis and regression modeling.
+
+## Key Activities
+
+- Dataset Loading and Inspection
+- Data Manipulation and Exploration
+- Exploratory Data Analysis (EDA)
+- Feature Distribution Analysis
+- Scatter Plot Visualization
+- Understanding Relationships Between Variables
+- Regression Model Implementation
+- Analyzing Model Results
+
+## Dataset
+**Social Network Ads Dataset**
+
+Important features commonly included:
+- Age
+- Estimated Salary
+- Purchased
+
+## Tools & Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+## Learning Outcomes
+
+- Improved practical data manipulation skills.
+- Learned to analyze feature distributions.
+- Explored relationships between numerical variables.
+- Practiced scatter plot visualization.
+- Gained hands-on experience with regression modeling.
+- Strengthened understanding of the Machine Learning workflow.
+
+## Repository Structure
+
+```text
+Day-06-Social-Network-Ads-EDA-Regression/
+│
+├── Social_Network_Ads_EDA.ipynb
+├── Social_Network_Ads.csv
+└── README.md
+```
+
+## Learning Journey
+This project is part of my daily Machine Learning practice series, focused on strengthening fundamental concepts through hands-on implementation.
+
+**Day 06 Completed – Learning by Doing!**
