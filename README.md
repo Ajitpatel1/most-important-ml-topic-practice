@@ -361,3 +361,124 @@ Day-06-Social-Network-Ads-EDA-Regression/
 This project is part of my daily Machine Learning practice series, focused on strengthening fundamental concepts through hands-on implementation.
 
 **Day 06 Completed – Learning by Doing!**
+
+
+
+
+
+# Day 07 – Min-Max Scaling | Machine Learning
+
+## 📌 Overview
+This repository contains a practical implementation of **Min-Max Scaling**, an important data preprocessing technique used in Machine Learning.
+
+Min-Max Scaling transforms numerical features into a fixed range, generally between 0 and 1, while preserving the relative distribution of the original values.
+
+In this practice, I implemented Min-Max Scaling using two approaches:
+
+1. **From Scratch:** Implemented the mathematical logic using Python functions and variables.
+2. **Using Scikit-learn:** Applied the built-in `MinMaxScaler` from the `sklearn.preprocessing` module.
+
+## 🎯 Learning Objectives
+- Understand the concept of Feature Scaling.
+- Learn why scaling is important in Machine Learning.
+- Understand the mathematical formula behind Min-Max Scaling.
+- Implement Min-Max Scaling manually using Python.
+- Apply Min-Max Scaling using Scikit-learn.
+- Compare manual implementation with library implementation.
+- Understand how scaling transforms numerical features.
+
+## 🧮 Mathematical Formula
+
+For the default range (0, 1):
+
+\[
+X_{scaled} = \frac{X-X_{min}}{X_{max}-X_{min}}
+\]
+
+Where:
+- `X` = Original value
+- `X_min` = Minimum value of the feature
+- `X_max` = Maximum value of the feature
+- `X_scaled` = Scaled value
+
+For a custom range (a, b):
+
+\[
+X_{scaled} = \frac{X-X_{min}}{X_{max}-X_{min}}(b-a)+a
+\]
+
+## 🛠️ Technologies Used
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+
+## 📚 Implementation Approaches
+
+### 1. Manual Implementation (From Scratch)
+- Calculated minimum and maximum values.
+- Created a custom Python function.
+- Applied the Min-Max Scaling formula.
+- Transformed numerical values into the desired range.
+
+### 2. Using Scikit-learn
+- Imported `MinMaxScaler` from `sklearn.preprocessing`.
+- Created a scaler object.
+- Applied `fit_transform()` to the data.
+- Examined the scaled output.
+
+## 📊 Key Concepts Learned
+- Feature Scaling
+- Data Preprocessing
+- Normalization
+- Min-Max Transformation
+- Python Functions
+- Scikit-learn Preprocessing
+
+## 💡 Why Is Min-Max Scaling Important?
+
+Features in a dataset may have different numerical ranges. For example, age may range from 18 to 60, while salary may range from 10,000 to 100,000.
+
+Min-Max Scaling brings numerical features into a common range, helping algorithms that are sensitive to feature magnitudes.
+
+It is particularly useful for:
+- K-Nearest Neighbors (KNN)
+- Artificial Neural Networks
+- Gradient-based optimization algorithms
+- Distance-based Machine Learning algorithms
+
+**Important:** Min-Max Scaling is sensitive to outliers because it uses minimum and maximum values.
+
+## ⚠️ Important Machine Learning Practice
+
+To prevent data leakage:
+- Split the dataset into training and testing sets first.
+- Use `fit_transform()` on training data.
+- Use only `transform()` on testing data.
+
+This ensures that the scaler learns minimum and maximum values from training data only.
+
+## 📁 Repository Structure
+
+```text
+Day-07-MinMax-Scaling/
+│
+├── MinMax_Scaling.ipynb
+└── README.md
+```
+
+## 🚀 Key Takeaway
+
+This practical helped me understand Min-Max Scaling from its mathematical foundation to its implementation using Python and Scikit-learn.
+
+Instead of simply using a predefined library, I also implemented the technique from scratch to understand how the transformation works internally.
+
+---
+
+**Learning Journey:** Day 07 – Most Important Machine Learning Techniques
+
+**Author:** Ajit Patel
+
+**Focus:** Practical Machine Learning | Python | Data Preprocessing
+
