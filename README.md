@@ -482,3 +482,61 @@ Instead of simply using a predefined library, I also implemented the technique f
 
 **Focus:** Practical Machine Learning | Python | Data Preprocessing
 
+
+
+# Day 08 – Data Normalization | Machine Learning
+
+## Overview
+This notebook explores Data Normalization, an important preprocessing technique in Machine Learning used to bring numerical features into a common scale.
+
+The practical implementation covers both built-in Python libraries and a custom implementation of Min-Max Scaling.
+
+## Topics Covered
+- Introduction to Data Normalization
+- Understanding Min-Max Scaling
+- Applying normalization to random numerical data
+- Normalization using the Wine Dataset (`wine.csv`)
+- Implementing Min-Max Scaling using Scikit-learn
+- Creating a custom Min-Max Scaling function
+- Comparing library-based and custom implementations
+- Checking data distribution before and after normalization
+- Understanding the effect of scaling on feature values
+
+## Techniques & Libraries
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn (`MinMaxScaler`)
+
+## Practical Implementations
+
+**1. Library-Based Implementation**
+
+Used Scikit-learn's `MinMaxScaler` to normalize numerical features.
+
+**2. Custom Implementation**
+
+Implemented Min-Max Scaling manually using a custom function and variables.
+
+Formula:
+
+`X_scaled = (X - X_min) / (X_max - X_min)`
+
+## Dataset
+- Randomly generated numerical data
+- Wine Dataset (`wine.csv`)
+
+## Learning Outcomes
+- Understanding why feature scaling is important.
+- Applying Min-Max Scaling using Scikit-learn.
+- Implementing normalization without relying entirely on built-in functions.
+- Comparing original and normalized data.
+- Understanding how normalization affects data distribution.
+
+## Conclusion
+This practical helped me understand the working of Min-Max Normalization through both library-based and manual implementations. It also provided hands-on experience with real-world dataset preprocessing.
+
+**Challenge:** Most Important Machine Learning Topics – Day 08
+
