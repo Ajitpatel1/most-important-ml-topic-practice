@@ -540,3 +540,25 @@ This practical helped me understand the working of Min-Max Normalization through
 
 **Challenge:** Most Important Machine Learning Topics – Day 08
 
+
+
+
+# Day 09 – Label Encoding & Ordinal Encoding
+
+Today, I practiced two important categorical data encoding techniques used in Machine Learning preprocessing.
+
+### Topics Covered
+- Label Encoding using Scikit-learn.
+- Ordinal Encoding using Scikit-learn.
+- Converting categorical values into numerical representations.
+- Applying encoding techniques to the Customer.csv dataset.
+- Understanding the difference between Label Encoding and Ordinal Encoding.
+
+### Tools & Libraries
+- Python
+- Pandas
+- Scikit-learn
+- Jupyter Notebook
+
+**Goal:** Understand how categorical data is transformed into numerical data before applying Machine Learning algorithms.
+
