@@ -562,3 +562,53 @@ Today, I practiced two important categorical data encoding techniques used in Ma
 
 **Goal:** Understand how categorical data is transformed into numerical data before applying Machine Learning algorithms.
 
+
+
+
+# Day 10 – Categorical Encoding in Machine Learning
+
+## Overview
+Today, I practiced Categorical Encoding using the `cars_2.csv` dataset as part of my Machine Learning preprocessing series.
+
+Categorical Encoding is an important preprocessing technique used to convert categorical data into numerical representations so that Machine Learning algorithms can process it.
+
+## Dataset
+- Dataset: `cars_2.csv`
+- Features: `brand`, `km_driven`, `fuel`, `owner`
+
+## Topics Covered
+
+### 1. Pandas – get_dummies()
+- Applied One-Hot Encoding using `pd.get_dummies()`.
+- Encoded `fuel` and `owner` columns.
+- Used `dtype=int` to generate integer-based encoded columns.
+- Observed the generated binary columns.
+
+### 2. Scikit-learn – OneHotEncoder
+- Imported `OneHotEncoder` from `sklearn.preprocessing`.
+- Used `drop='first'` to avoid redundant dummy columns.
+- Applied `fit_transform()` on training data.
+- Practiced encoding categorical features from the dataset.
+
+### 3. Data Handling
+- Used `np.hstack()` to combine encoded categorical features with numerical and other features.
+- Explored brand frequency using `value_counts()`.
+
+## Key Learnings
+- Understanding categorical data preprocessing.
+- Difference between Pandas and Scikit-learn encoding.
+- Converting categorical features into numerical representations.
+- Understanding One-Hot Encoding and dummy variables.
+- Combining encoded features with other dataset features.
+
+## Tools & Libraries
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+
+## Progress
+Day 10 of my Machine Learning preprocessing and important topics practice series.
+
+**Goal:** Building strong practical foundations in Machine Learning through daily coding and hands-on datasets.
