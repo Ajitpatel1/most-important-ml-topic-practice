@@ -612,3 +612,29 @@ Categorical Encoding is an important preprocessing technique used to convert cat
 Day 10 of my Machine Learning preprocessing and important topics practice series.
 
 **Goal:** Building strong practical foundations in Machine Learning through daily coding and hands-on datasets.
+
+
+
+
+## Day 11 – ColumnTransformer & Feature Preprocessing
+
+**Dataset:** covid_toy.csv
+
+### Topics Practiced
+- SimpleImputer – Mean Imputation
+- OrdinalEncoder – Encoding cough severity
+- OneHotEncoder – Encoding gender and city
+- Manual Column Transformation using NumPy
+- ColumnTransformer – Applying multiple transformations
+- Train-Test Split
+- Handling numerical and categorical features
+
+### Libraries
+- Pandas
+- NumPy
+- Scikit-learn
+
+### Learning Outcome
+Learned to apply different preprocessing techniques to different columns and combine them using Scikit-learn's ColumnTransformer.
+
+**Day 11 completed in my Most Important ML Topics challenge.**
