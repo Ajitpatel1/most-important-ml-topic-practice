@@ -638,3 +638,50 @@ Day 10 of my Machine Learning preprocessing and important topics practice series
 Learned to apply different preprocessing techniques to different columns and combine them using Scikit-learn's ColumnTransformer.
 
 **Day 11 completed in my Most Important ML Topics challenge.**
+
+
+
+
+# Day 12 – Most Important Machine Learning Topics
+
+## End-to-End ML Pipeline & Feature Selection
+
+**Day:** 12  
+**Challenge:** Most Important Machine Learning Topics  
+**Dataset:** train.csv
+
+### Topics Covered
+
+1. Train-Test Split
+2. Column Transformer
+3. Machine Learning Pipeline
+4. SelectKBest Feature Selection
+5. Chi-Square Statistical Test
+6. Simple Imputer
+7. One-Hot Encoding
+8. Min-Max Scaling
+9. Decision Tree Classifier
+
+### Libraries Used
+
+- Pandas
+- NumPy
+- Seaborn
+- Matplotlib
+- Scikit-learn
+
+### Learning Objectives
+
+- Understanding machine learning preprocessing workflows.
+- Handling missing values and categorical features.
+- Applying feature selection techniques.
+- Combining preprocessing steps using Pipeline and ColumnTransformer.
+- Preparing data for classification using Decision Tree.
+
+### Dataset
+
+`train.csv`
+
+### Key Learning
+
+Understanding how different preprocessing techniques and feature selection methods can be combined to build a structured machine learning workflow.
