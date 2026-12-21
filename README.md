@@ -685,3 +685,69 @@ Learned to apply different preprocessing techniques to different columns and com
 ### Key Learning
 
 Understanding how different preprocessing techniques and feature selection methods can be combined to build a structured machine learning workflow.
+
+
+
+
+
+# Day 13 – Feature Transformation in Machine Learning
+
+## Overview
+Day 13 focuses on Feature Transformation techniques and their impact on data distribution and machine learning model performance.
+
+Practical experiments were performed using Python and Scikit-learn.
+
+## Topics Covered
+
+### 1. Feature Transformation
+- Log Transformation
+- FunctionTransformer
+- np.log1p()
+- ColumnTransformer
+- Train and Test Data Transformation
+
+### 2. Distribution Analysis
+- Histogram Visualization
+- Q-Q Plot
+- Before and After Transformation Comparison
+- Understanding Skewness and Distribution
+
+### 3. Machine Learning Models
+- Logistic Regression
+- Decision Tree Classifier
+
+### 4. Model Evaluation
+- Accuracy Score
+- Cross Validation
+- cross_val_score()
+- Model Performance Comparison
+
+## Model Performance
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 78.39% |
+| Decision Tree | 65.36% |
+
+*Values are based on the notebook outputs.*
+
+## Libraries Used
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- SciPy
+
+## Learning Outcomes
+- Learned how feature transformation changes data distributions.
+- Practiced log transformation using FunctionTransformer.
+- Compared Q-Q plots before and after transformation.
+- Applied ColumnTransformer.
+- Evaluated Logistic Regression and Decision Tree models.
+- Practiced cross-validation for model evaluation.
+
+## Practical Work
+All concepts were implemented using Python in Jupyter Notebook.
+
+**Day 13 Status: Completed ✅**
