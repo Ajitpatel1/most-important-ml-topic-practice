@@ -751,3 +751,139 @@ Practical experiments were performed using Python and Scikit-learn.
 All concepts were implemented using Python in Jupyter Notebook.
 
 **Day 13 Status: Completed ✅**
+
+
+
+
+
+
+# Day 14 – Feature Transformation & Linear Regression
+
+## 📌 Overview
+
+Day 14 of my Machine Learning Most Important Topics series focuses on understanding Feature Transformation, Data Distribution Analysis, and Linear Regression using Python and Scikit-learn.
+
+In this practical session, I worked with the Concrete Strength dataset and explored how different feature transformation techniques affect the distribution of numerical data.
+
+I also implemented a Linear Regression model to understand the complete machine learning workflow, including data preparation, model training, prediction, and evaluation.
+
+## 🎯 Objectives
+
+- Understand the importance of feature transformation.
+- Analyze numerical feature distributions.
+- Apply Power Transformation.
+- Compare original and transformed data distributions.
+- Understand Q-Q Plot visualization.
+- Implement Linear Regression.
+- Evaluate model performance using R² Score.
+
+## 📚 Topics Covered
+
+### 1. Dataset Exploration
+- Loading datasets using Pandas.
+- Exploring dataset dimensions using `shape`.
+- Understanding data types using `info()`.
+- Viewing records using `head()`.
+- Performing statistical analysis using `describe()`.
+
+### 2. Data Preprocessing
+- Separating independent and dependent variables.
+- Selecting numerical features.
+- Splitting data into training and testing sets.
+- Preparing data for machine learning algorithms.
+
+### 3. Linear Regression
+- Importing Linear Regression from Scikit-learn.
+- Training the model using training data.
+- Generating predictions using test data.
+- Evaluating model performance using R² Score.
+
+### 4. Feature Transformation
+- Understanding the need for feature transformation.
+- Applying Power Transformation.
+- Studying changes in numerical feature distributions.
+- Comparing data before and after transformation.
+
+### 5. Data Distribution Visualization
+- Histogram visualization.
+- KDE (Kernel Density Estimation).
+- Q-Q Plot analysis.
+- Comparing original and transformed distributions.
+
+## 🛠️ Technologies & Libraries
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| NumPy | Numerical operations |
+| Pandas | Data manipulation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning and preprocessing |
+| Jupyter Notebook | Practical implementation |
+
+## 🔄 Machine Learning Workflow
+
+1. Import required Python libraries.
+2. Load the Concrete Strength dataset.
+3. Perform initial data exploration.
+4. Analyze numerical features.
+5. Separate input features and target variable.
+6. Perform train-test splitting.
+7. Train the Linear Regression model.
+8. Generate predictions.
+9. Evaluate model performance using R² Score.
+10. Apply Power Transformation.
+11. Visualize original and transformed distributions.
+12. Compare feature distributions using histograms and Q-Q plots.
+
+## 📊 Practical Learning Outcomes
+
+After completing this practical, I strengthened my understanding of:
+
+- Why feature transformation is important in machine learning.
+- How skewed distributions can affect data analysis and modelling.
+- How Power Transformation changes numerical feature distributions.
+- How Q-Q plots help examine distribution characteristics.
+- How to implement a Linear Regression model using Scikit-learn.
+- How to evaluate regression performance using R² Score.
+- How visualization helps understand preprocessing results.
+
+## 💡 Real-World Applications
+
+Feature transformation and regression techniques are useful in:
+
+- House price prediction.
+- Sales forecasting.
+- Customer behaviour analysis.
+- Financial data modelling.
+- Industrial strength prediction.
+- Business performance analysis.
+
+## 📁 Project Structure
+
+```text
+Day_14_Feature_Transformation/
+│
+├── Day_14_Feature_Transformation.ipynb
+│
+└── README.md
+```
+
+## 📝 Conclusion
+
+Day 14 helped me understand the relationship between data preprocessing, feature transformation, statistical visualization, and machine learning.
+
+Through hands-on implementation, I practiced transforming numerical features, analyzing their distributions, and building a Linear Regression model.
+
+This practical strengthened my foundation in machine learning preprocessing and improved my understanding of how data preparation contributes to the modelling workflow.
+
+---
+
+**Progress:** Day 14 Completed ✅
+
+**Learning Series:** Machine Learning – Most Important Topics
+
+**Author:** Ajit Patel
+
+#MachineLearning #Python #FeatureTransformation #LinearRegression #DataPreprocessing #ScikitLearn #DataScience #MachineLearningJourney
