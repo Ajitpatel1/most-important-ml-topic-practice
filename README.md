@@ -887,3 +887,57 @@ This practical strengthened my foundation in machine learning preprocessing and 
 **Author:** Ajit Patel
 
 #MachineLearning #Python #FeatureTransformation #LinearRegression #DataPreprocessing #ScikitLearn #DataScience #MachineLearningJourney
+
+
+
+
+
+
+# Day 15 – Binning and Binarization | Machine Learning
+
+## 📌 Overview
+On Day 15 of my Machine Learning practice journey, I explored two important data preprocessing techniques: **Binning and Binarization**.
+
+I implemented both techniques on the `train.csv` dataset to understand how numerical features can be transformed into meaningful categories and binary values.
+
+## 📚 Topics Covered
+
+### 1. Binning
+- Understanding Binning in Machine Learning.
+- Converting continuous numerical data into discrete intervals.
+- Understanding Equal Width Binning.
+- Understanding Equal Frequency Binning.
+- Applying Binning on the `train.csv` dataset.
+- Analyzing the impact of binning on numerical features.
+
+### 2. Binarization
+- Understanding Binarization.
+- Converting numerical values into binary values (0 and 1).
+- Understanding threshold-based transformation.
+- Applying Binarization on the `train.csv` dataset.
+- Observing how numerical features are converted into binary representations.
+
+## 🛠️ Technologies & Libraries
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+
+## 🎯 Learning Outcomes
+- Understood the difference between Binning and Binarization.
+- Learned how to transform continuous data into categorical intervals.
+- Learned how threshold-based binary transformation works.
+- Practiced feature preprocessing using real-world dataset features.
+- Improved understanding of data preprocessing for Machine Learning models.
+
+## 📂 Dataset
+- Dataset: `train.csv`
+- Applied Binning and Binarization techniques to numerical features.
+
+## 🚀 Conclusion
+Day 15 strengthened my understanding of feature engineering and data preprocessing. These techniques help transform raw numerical data into formats that can be useful for Machine Learning algorithms.
+
+**Consistency is the key to mastering Machine Learning!**
+
+#MachineLearning #DataPreprocessing #Binning #Binarization #FeatureEngineering #Python #ScikitLearn #100DaysOfML
