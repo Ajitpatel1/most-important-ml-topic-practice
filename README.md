@@ -941,3 +941,58 @@ Day 15 strengthened my understanding of feature engineering and data preprocessi
 **Consistency is the key to mastering Machine Learning!**
 
 #MachineLearning #DataPreprocessing #Binning #Binarization #FeatureEngineering #Python #ScikitLearn #100DaysOfML
+
+
+
+
+
+# Day 16 – Titanic Toy Dataset | Exploratory Data Analysis (EDA)
+
+## 📌 Overview
+On Day 16, I worked with the **Titanic Toy Dataset** and performed detailed data exploration, analysis, visualization, and preprocessing.
+
+The main objective was to understand the dataset, identify missing values, convert numerical data into appropriate numeric formats, and prepare the dataset for further Machine Learning tasks.
+
+## 📚 Topics Covered
+
+1. **Dataset Exploration**
+   - Understanding dataset structure.
+   - Examining rows and columns.
+   - Analyzing data types and statistical summaries.
+
+2. **Exploratory Data Analysis (EDA)**
+   - Understanding numerical and categorical features.
+   - Identifying important patterns and relationships.
+   - Analyzing feature distributions.
+
+3. **Data Visualization**
+   - Creating visual representations of the dataset.
+   - Understanding patterns and distributions.
+   - Exploring relationships between features.
+
+4. **Data Cleaning & Preprocessing**
+   - Converting numerical values into appropriate numeric formats.
+   - Identifying missing values.
+   - Handling and filling missing values.
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## 🎯 Learning Outcomes
+- Improved understanding of real-world dataset exploration.
+- Learned how to analyze and visualize data effectively.
+- Practiced handling missing values.
+- Understood numerical data conversion.
+- Improved practical EDA and data preprocessing skills.
+
+## 🚀 Conclusion
+Day 16 strengthened my practical understanding of Exploratory Data Analysis and Data Preprocessing using the Titanic Toy Dataset.
+
+**Consistency is the key to becoming a better Machine Learning Engineer.**
+
+#MachineLearning #Python #EDA #DataAnalysis #DataPreprocessing #TitanicDataset
