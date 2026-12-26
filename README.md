@@ -996,3 +996,67 @@ Day 16 strengthened my practical understanding of Exploratory Data Analysis and 
 **Consistency is the key to becoming a better Machine Learning Engineer.**
 
 #MachineLearning #Python #EDA #DataAnalysis #DataPreprocessing #TitanicDataset
+
+
+
+
+
+# Day 17 – Date & Time Feature Engineering | Machine Learning Challenge
+
+## 📌 Overview
+On Day 17 of my Machine Learning learning challenge, I focused on **Date & Time Data Preprocessing and Feature Engineering** using Python, Pandas, and NumPy.
+
+I worked on handling date-related data and extracting meaningful features from a date column to make the dataset more useful for analysis and machine learning models.
+
+## 🎯 Topics Covered
+
+- Imported Pandas and NumPy.
+- Loaded CSV datasets using `pd.read_csv()`.
+- Explored datasets using `head()` and `info()`.
+- Converted date columns into datetime format using `pd.to_datetime()`.
+- Extracted different date and time features using Pandas `.dt` accessor.
+
+## 🛠️ Date & Time Features Extracted
+
+- **Year:** Extracted year from the date.
+- **Month:** Extracted numerical month.
+- **Month Name:** Extracted the name of the month.
+- **Day:** Extracted day of the month.
+- **Week:** Extracted week-related information.
+- **Day Name:** Identified the weekday.
+- **Week Number:** Extracted ISO calendar week number.
+- **Quarter:** Identified the quarter of the year.
+- **Season:** Created season-based features using conditional logic.
+
+## 💻 Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+## 📚 Key Learnings
+
+1. Learned how to convert object-type date columns into datetime format.
+2. Understood how to extract useful information from dates.
+3. Practiced Pandas `.dt` accessor.
+4. Learned how to create new features from existing date columns.
+5. Understood the importance of date-time preprocessing in Machine Learning.
+
+## 🚀 Why Is This Important?
+
+Date & Time Feature Engineering helps Machine Learning models identify patterns related to time.
+
+For example:
+- Sales trends across different months.
+- Weekly and seasonal demand patterns.
+- Customer purchasing behavior.
+- Business performance across quarters.
+
+## 📈 Challenge Progress
+
+**Day 17 / ML Learning Challenge**
+
+Continuously learning and implementing important Machine Learning concepts through practical coding.
+
+#MachineLearning #Python #Pandas #NumPy #FeatureEngineering #DataPreprocessing #DateTime #100DaysOfCode
