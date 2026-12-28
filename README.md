@@ -1060,3 +1060,62 @@ For example:
 Continuously learning and implementing important Machine Learning concepts through practical coding.
 
 #MachineLearning #Python #Pandas #NumPy #FeatureEngineering #DataPreprocessing #DateTime #100DaysOfCode
+
+
+
+
+
+
+# Day 18 – Missing Value Imputation | Most Important ML Topics
+
+## 📌 Overview
+As part of my **Most Important Machine Learning Topics Challenge**, I worked with the `data_science_job.csv` dataset containing approximately 19,000 rows.
+
+The main objective of this practical was to understand how missing values affect a dataset and how imputation techniques can help handle them without unnecessarily losing valuable information.
+
+## 🎯 What I Practiced
+
+- Loaded and explored the dataset.
+- Identified missing values in different columns.
+- Analyzed the distribution of data before imputation.
+- Applied missing value imputation techniques.
+- Visualized distributions after imputation.
+- Compared Before vs After Imputation.
+- Observed how imputation affects the original data distribution.
+
+## 📊 Practical Analysis
+
+One of the most important parts of this practical was comparing the data distribution before and after handling missing values.
+
+This helped me understand whether the imputation process maintained the original distribution or introduced noticeable changes.
+
+## 🛠️ Technologies & Libraries
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## 📚 Key Learnings
+
+1. Understanding missing values in real-world datasets.
+2. Why missing value handling is important in Machine Learning.
+3. Understanding the impact of imputation on data distribution.
+4. Visualizing data before and after preprocessing.
+5. Preserving useful information instead of blindly removing missing records.
+
+## 💡 Real-World Importance
+
+In real-world Data Science projects, datasets often contain incomplete information.
+
+Proper missing value handling is an important preprocessing step because missing data can affect statistical analysis, model training, and prediction quality.
+
+## 🚀 Challenge Progress
+
+**Day 18 / Most Important ML Topics Challenge**
+
+Consistency is the key to becoming a better Machine Learning Engineer.
+
+#MachineLearning #DataPreprocessing #MissingValues #Python #DataScience #EDA
