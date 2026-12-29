@@ -1119,3 +1119,63 @@ Proper missing value handling is an important preprocessing step because missing
 Consistency is the key to becoming a better Machine Learning Engineer.
 
 #MachineLearning #DataPreprocessing #MissingValues #Python #DataScience #EDA
+
+
+
+
+
+# Day 19 – Numerical Missing Value Imputation
+
+## 📌 Overview
+On Day 19 of my **Most Important Machine Learning Topics** challenge, I worked on handling missing values in numerical columns using Mean and Median Imputation.
+
+I used the `titanic_toy_new.csv` dataset to understand how different imputation techniques affect numerical data and its distribution.
+
+## 🎯 Topics Covered
+- Handling missing values in numerical columns.
+- Mean Imputation.
+- Median Imputation.
+- Before and After Imputation Analysis.
+- Distribution Comparison using KDE Plots.
+- Boxplot Visualization.
+- Understanding the impact of imputation on data distribution.
+
+## 🛠️ Techniques Implemented
+
+**1. Mean Imputation**
+
+Replaced missing numerical values with the mean of the respective column.
+
+**2. Median Imputation**
+
+Replaced missing numerical values with the median of the respective column.
+
+## 📊 Visualization & Analysis
+
+Compared the original and imputed distributions of the `Age` and `Fare` columns using KDE plots.
+
+Also used boxplots to observe the spread of numerical values and identify potential outliers.
+
+### Key Observations
+- Compared original distributions with mean and median imputed distributions.
+- Observed that the imputed distributions remained relatively close to the original distributions.
+- Mean and Median Imputation showed different effects on the shape of the distributions.
+- Visualized the changes before and after handling missing values.
+
+## 💻 Technologies & Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## 📁 Dataset
+`titanic_toy_new.csv`
+
+## 📚 Key Learning
+Learned how to handle missing values in numerical features using Mean and Median Imputation and how to evaluate their impact through distribution plots and boxplots.
+
+**Day 19 Completed! 🚀**
+
+Continuing my journey of learning and implementing important Machine Learning concepts through daily practical exercises.
