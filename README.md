@@ -1179,3 +1179,53 @@ Learned how to handle missing values in numerical features using Mean and Median
 **Day 19 Completed! 🚀**
 
 Continuing my journey of learning and implementing important Machine Learning concepts through daily practical exercises.
+
+
+
+
+
+
+# Day 20 - Categorical Missing Value Imputation
+
+## Overview
+On Day 20 of my Machine Learning practice challenge, I worked on handling missing values in categorical features using imputation techniques.
+
+The main objective was to understand how missing categorical data can be handled without significantly changing the original data distribution.
+
+## Dataset
+I used the `train (2).csv` dataset and selected the following columns:
+
+- `GarageQual`
+- `FireplaceQu`
+- `SalePrice`
+
+```python
+data = pd.read_csv(
+    'train (2).csv',
+    usecols=['GarageQual', 'FireplaceQu', 'SalePrice']
+)
+```
+
+## Topics Covered
+
+1. Identifying missing values in categorical columns.
+2. Analyzing missing value percentages.
+3. Handling missing categorical values using imputation.
+4. Applying frequent category (mode) imputation.
+5. Comparing distributions before and after imputation.
+6. Checking how imputation affects categorical feature distributions.
+
+## Key Learning
+
+- Understood why categorical missing values need proper treatment.
+- Learned how frequent category imputation works.
+- Analyzed the impact of imputation on the original distribution.
+- Understood the importance of preserving data quality during preprocessing.
+
+## Conclusion
+
+Categorical missing value imputation is an important preprocessing step in Machine Learning. Distribution comparison before and after imputation helps evaluate whether the selected imputation technique introduces significant changes to the data.
+
+**Day 20 Completed!** 🚀
+
+#MachineLearning #DataPreprocessing #MissingValueImputation #Python #Pandas #EDA
