@@ -1229,3 +1229,83 @@ Categorical missing value imputation is an important preprocessing step in Machi
 **Day 20 Completed!** 🚀
 
 #MachineLearning #DataPreprocessing #MissingValueImputation #Python #Pandas #EDA
+
+
+
+
+
+
+# Day 21 – KNN Imputation & Missing Value Handling
+
+## Overview
+This project is part of my 30 Days of Machine Learning Challenge.
+
+On Day 21, I worked on handling missing values in the Titanic dataset using different imputation techniques. I explored KNN Imputation and Simple Imputation and compared their impact on the original data distribution.
+
+## Dataset
+- Dataset: Titanic Dataset
+- File: `train.csv`
+- Selected Features:
+  - Survived
+  - Pclass
+  - Age
+  - Fare
+
+## Topics Covered
+
+### 1. Data Loading & Exploration
+- Imported the required Python libraries.
+- Loaded the Titanic dataset using Pandas.
+- Selected relevant columns.
+- Explored missing values in the dataset.
+
+### 2. Train-Test Split
+- Separated independent and dependent variables.
+- Divided the dataset into training and testing sets.
+- Used random_state for reproducibility.
+
+### 3. KNN Imputation
+- Implemented `KNNImputer` from Scikit-learn.
+- Used K-Nearest Neighbors to estimate missing values.
+- Applied imputation on training and testing datasets.
+- Converted the imputed arrays back into Pandas DataFrames.
+
+### 4. Distribution Comparison
+- Compared original and imputed data distributions.
+- Used Seaborn KDE plots.
+- Visualized the impact of KNN Imputation on the Age feature.
+
+### 5. Simple Imputation
+- Implemented `SimpleImputer`.
+- Used median strategy for filling missing values.
+- Compared median imputation with KNN imputation.
+- Visualized the differences between original, KNN-imputed and median-imputed distributions.
+
+### 6. Model Evaluation
+- Explored prediction and error evaluation using Mean Squared Error (MSE).
+
+## Libraries Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Feature-engine
+
+## Key Learnings
+- Understood how missing values affect machine learning datasets.
+- Learned how KNN Imputer estimates missing values using neighboring observations.
+- Understood the difference between KNN Imputation and Simple Imputation.
+- Learned why median imputation can be useful for numerical features.
+- Compared data distributions before and after imputation.
+- Understood the importance of fitting imputation techniques on training data to avoid data leakage.
+
+## Conclusion
+This practical helped me understand different missing value imputation techniques and their effects on data distribution.
+
+I learned that selecting an appropriate imputation strategy is an important preprocessing step before building reliable machine learning models.
+
+---
+
+**Day 21 Completed – 30 Days of Machine Learning Challenge.**
