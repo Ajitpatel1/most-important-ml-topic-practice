@@ -1309,3 +1309,43 @@ I learned that selecting an appropriate imputation strategy is an important prep
 ---
 
 **Day 21 Completed – 30 Days of Machine Learning Challenge.**
+
+
+
+
+
+
+# Day 22 - Z-Score Method for Outlier Detection
+
+## Overview
+Today, I practiced the Z-Score method for detecting and handling outliers using the `placement.csv` dataset.
+
+## Topics Covered
+- Understanding Z-Score
+- Detecting outliers using the Z-Score method
+- Applying the Z-Score method to numerical features
+- Comparing data distribution before and after outlier treatment
+- Visualizing the impact of outlier removal
+
+## Practical Implementation
+1. Loaded the placement dataset.
+2. Analyzed the original data distribution.
+3. Applied the Z-Score method to identify outliers.
+4. Handled the detected outliers.
+5. Compared the distribution before and after applying the method.
+
+## Key Learning
+Learned how Z-Score helps identify observations that are significantly far from the mean and how outlier treatment affects data distribution.
+
+## Dataset
+`placement.csv`
+
+## Tools & Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+
+**Day 22 of My Machine Learning Practice Challenge 🚀**
