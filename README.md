@@ -1349,3 +1349,67 @@ Learned how Z-Score helps identify observations that are significantly far from 
 - SciPy
 
 **Day 22 of My Machine Learning Practice Challenge 🚀**
+
+
+
+
+
+
+# Day 23 - Outlier Detection and Treatment Using IQR Method
+
+## Overview
+In this project, I performed outlier detection and treatment using the **Interquartile Range (IQR) Method** on the `placement.csv` dataset.
+
+The main objective was to identify extreme values, treat outliers, and understand how outlier treatment affects the distribution of data.
+
+## Concepts Covered
+- Understanding Outliers
+- Interquartile Range (IQR)
+- First Quartile (Q1)
+- Third Quartile (Q3)
+- Lower Bound and Upper Bound
+- Outlier Detection
+- Outlier Treatment
+- Before and After Distribution Comparison
+
+## Methodology
+
+1. Loaded and explored the placement dataset.
+2. Calculated Q1 and Q3.
+3. Calculated IQR using:
+
+   `IQR = Q3 - Q1`
+
+4. Identified lower and upper bounds:
+
+   `Lower Bound = Q1 - 1.5 * IQR`
+
+   `Upper Bound = Q3 + 1.5 * IQR`
+
+5. Detected values outside the calculated boundaries.
+6. Treated the identified outliers.
+7. Compared data distributions before and after treatment using visualizations.
+
+## Dataset
+- **Dataset Name:** placement.csv
+
+## Key Learning Outcomes
+- Learned how to detect outliers using the IQR method.
+- Understood how extreme values affect data distribution.
+- Practiced outlier treatment techniques.
+- Compared distributions before and after outlier treatment.
+- Improved practical understanding of data preprocessing in Machine Learning.
+
+## Tools & Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+## Conclusion
+This practical helped me understand how the IQR method can be used to identify and treat outliers in a dataset. Comparing distributions before and after treatment provided a better understanding of the impact of outlier handling during data preprocessing.
+
+---
+
+**Day 23 Completed | Machine Learning Practical Challenge**
